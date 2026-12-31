@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  background: #ddd url("Mac-Jour.png") center max(50%, -1.6vw) / cover no-repeat;
+  color: white;
+  font: bold min(2.25rem, 6vw, 10dvh)/1.2 Arial, sans-serif;
+  text-align: center;
+  user-select: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: black;
+    background-image: url("Mac-Nuit.png");
+  }
+}
+
+@media (orientation: portrait) {
+  body {
+    background-image: url("iPhone-14-Pro-Jour.png");
+    background-position: center;
+  }
+}
+
+@media (orientation: portrait) and (prefers-color-scheme: dark) {
+  body { background-image: url("iPhone-14-Pro-Nuit.png"); }
+}
+
+main {
+  max-width: 84vw;
+  padding: min(2rem, 5dvh) min(5rem, 5vw);
+  border-radius: 1rem;
+  background: rgb(0 0 0 / 20%);
+  backdrop-filter: blur(5px);
+  box-shadow: 1px 0 10px rgb(0 0 0 / 20%);
+}
+
+time {
+  display: block;
+  font-size: 2.67em;
+  border-bottom: 2px solid;
+  padding-bottom: 0.08em;
+  margin-bottom: 0.1em;
+}
+
+#greeting {
+  font-size: 1.33em;
+  margin-top: 0.12em;
+}

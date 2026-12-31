@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      path { fill: white; }
+    }
+  </style>
+  <path fill="black" fill-rule="evenodd" d="
+    M1 18 2 4Q2 1 5 3L12 8Q16 7 20 8L27 3Q30 1 30 4L31 18C32 34 0 34 1 18Z
+    M6 17a4 4.5 0 1 0 8 0 4 4.5 0 1 0-8 0
+    M18 17a4 4.5 0 1 0 8 0 4 4.5 0 1 0-8 0
+    M9 17a1.5 3.5 0 1 0 3 0 1.5 3.5 0 1 0-3 0
+    M21 17a1.5 3.5 0 1 0 3 0 1.5 3.5 0 1 0-3 0
+    M14 22h4l-2 2Z"/>
+</svg>
