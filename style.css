@@ -3,7 +3,7 @@ body {
   min-height: 100dvh;
   display: grid;
   place-items: center;
-  background: #ddd url("Mac-Jour.png") center max(50%, -1.6vw) / cover no-repeat;
+  background: #ddd url("Mac-Jour.webp") center max(50%, -1.6vw) / cover no-repeat;
   color: white;
   font: bold min(2.25rem, 6vw, 10dvh)/1.2 Arial, sans-serif;
   text-align: center;
@@ -13,19 +13,19 @@ body {
 @media (prefers-color-scheme: dark) {
   body {
     background-color: black;
-    background-image: url("Mac-Nuit.png");
+    background-image: url("Mac-Nuit.webp");
   }
 }
 
 @media (orientation: portrait) {
   body {
-    background-image: url("iPhone-14-Pro-Jour.png");
+    background-image: url("iPhone-14-Pro-Jour.webp");
     background-position: center;
   }
 }
 
 @media (orientation: portrait) and (prefers-color-scheme: dark) {
-  body { background-image: url("iPhone-14-Pro-Nuit.png"); }
+  body { background-image: url("iPhone-14-Pro-Nuit.webp"); }
 }
 
 /* Safari clips fixed backgrounds at its bars. Keep the photo in the document. */
