@@ -28,6 +28,25 @@ body {
   body { background-image: url("iPhone-14-Pro-Nuit.png"); }
 }
 
+/* Safari clips fixed backgrounds at its bars. Keep the photo in the document. */
+@supports (-webkit-touch-callout: none) {
+  @media (orientation: portrait) {
+    html {
+      background: Canvas;
+      overscroll-behavior: none;
+      scrollbar-width: none;
+      scroll-snap-type: y mandatory;
+    }
+
+    body {
+      padding-block: 15svh;
+      touch-action: pinch-zoom;
+    }
+
+    main { scroll-snap-align: center; }
+  }
+}
+
 main {
   max-width: 84vw;
   padding: min(2rem, 5dvh) min(5rem, 5vw);
