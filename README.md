@@ -20,7 +20,7 @@ The wallpaper also adapts to your screen orientation.
 
 - In [script.js](script.js), replace `Guillaume` with your name. Edit the
   `greeting` function to change the messages or when they appear.
-- To change a wallpaper, replace its PNG source below, keep the filename,
+- To change a wallpaper, replace its PNG source in `images/`, keep the filename,
   and [rebuild the WebP wallpapers](#build-the-webp-wallpapers).
 
 | Orientation | Light theme | Dark theme |
@@ -30,7 +30,7 @@ The wallpaper also adapts to your screen orientation.
 
 ## Build the WebP wallpapers
 
-The site loads the WebP files directly. You only need to rebuild them when
+The site loads the WebP files from `public/`. You only need to rebuild them when
 you change the PNG sources.
 
 If you don't have `cwebp`, install it on macOS with Homebrew.
@@ -42,11 +42,13 @@ brew install webp
 From the repository root, run the following command in Bash or Zsh.
 
 ```sh
-for file in Mac-*.png iPhone-14-Pro-*.png; do
-  cwebp -q 92 -sharp_yuv "$file" -o "${file%.png}.webp"
+mkdir -p public
+for file in images/*.png; do
+  name=${file##*/}
+  cwebp -q 92 -sharp_yuv "$file" -o "public/${name%.png}.webp"
 done
 ```
 
-This creates or replaces the four `.webp` files next to their PNG sources
+This creates or replaces the four `.webp` files in `public/`
 at quality 92, preserving the original dimensions. For example,
-`Mac-Jour.png` produces `Mac-Jour.webp`. The PNG files stay unchanged.
+`images/Mac-Jour.png` produces `public/Mac-Jour.webp`. The PNG files stay unchanged.
